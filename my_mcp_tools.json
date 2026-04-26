@@ -1,0 +1,60 @@
+{
+  "tools": [
+    {
+      "name": "light_control",
+      "description": "Управление светом в доме. Включает или выключает свет в указанной комнате.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "room": {
+            "type": "string",
+            "description": "Название комнаты (например: kitchen, bedroom, livingroom, bathroom)"
+          },
+          "state": {
+            "type": "string",
+            "enum": ["on", "off"],
+            "description": "Действие: on для включения, off для выключения"
+          }
+        },
+        "required": ["room", "state"]
+      }
+    },
+    {
+      "name": "set_temperature",
+      "description": "Установка температуры для обогревателя или кондиционера.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "device": {
+            "type": "string",
+            "description": "Название устройства (например: boiler, ac, heater)"
+          },
+          "temperature": {
+            "type": "integer",
+            "description": "Температура в градусах Цельсия"
+          }
+        },
+        "required": ["device", "temperature"]
+      }
+    },
+    {
+      "name": "curtain_control",
+      "description": "Управление шторами: открыть, закрыть или установить в промежуточное положение.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "room": {
+            "type": "string",
+            "description": "Название комнаты"
+          },
+          "position": {
+            "type": "string",
+            "enum": ["open", "close", "half"],
+            "description": "Положение штор"
+          }
+        },
+        "required": ["room", "position"]
+      }
+    }
+  ]
+}

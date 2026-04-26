@@ -1,0 +1,11 @@
+{
+  "mqtt": {
+    "endpoint": "srv2.clusterfly.ru",
+    "port": 9991,
+    "client_id": "ESP32_XiaoZhi_001",
+    "username": "user_20c218dd",
+    "password": "I_rhXprsQBRVB",
+    "publish_topic": "user_20c218dd/device/state",
+    "subscribe_topic": "user_20c218dd/device/command"
+  }
+}

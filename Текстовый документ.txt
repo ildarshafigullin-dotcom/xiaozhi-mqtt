@@ -1,0 +1,14 @@
+{
+  "tools": [
+    {
+      "name": "light_control",
+      "description": "Управление светом",
+      "parameters": {
+        "room": "string",
+        "state": "on/off"
+      },
+      "mqtt_topic": "user_20c218dd/{room}/light",
+      "mqtt_payload": "{state}"
+    }
+  ]
+}
